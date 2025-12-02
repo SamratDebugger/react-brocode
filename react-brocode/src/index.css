@@ -1,0 +1,20 @@
+.iphone{
+ background-color: grey;
+ padding: 40px;
+ border-radius: 1000px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+
+}
+.iphone img{
+  width: 100%;
+}
+.box p{
+  text-align: center;
+}
+.deals{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 20px;
+}
