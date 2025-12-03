@@ -1,0 +1,17 @@
+
+
+.box{
+height: 400px;
+width: 300px;
+border-radius:20px ;
+}
+
+
+.bgRed{
+background-color: red;
+
+}
+.bgBlack{
+background-color: black;
+
+}

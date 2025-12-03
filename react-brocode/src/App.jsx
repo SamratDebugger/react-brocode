@@ -3,6 +3,7 @@ import Footer from "./Components/Footer";
 import Food from "./Components/food";
 import Card from "./Components/Card";
 import TrendingCat from "./Components/TrendingCat";
+import StateMng from "./Components/StateMng";
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <Food />
       <Card />
       <TrendingCat />
+      <StateMng />
     </>
   );
 }
